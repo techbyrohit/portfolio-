@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Baghel | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="C:\Users\Lenovo\Desktop\WhatsApp Image 2025-06-13 at 7.25.16 PM.jpeg">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #1a1a1a;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-brand {
+      font-size: 24px;
+      font-weight: 600;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links li a {
+      text-decoration: none;
+      color: #ccc;
+      transition: 0.3s;
+    }
+    .nav-links li a:hover {
+      color: #ff9800;
+    }
+    .btn {
+      padding: 10px 20px;
+      background-color: #ff9800;
+      color: #000;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #ffa733;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 40px;
+      flex-wrap: wrap;
+    }
+    .hero-text h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+    .hero-text .highlight {
+      color: #ff9800;
+    }
+    .hero-img img {
+      width: 250px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255, 152, 0, 0.5);
+    }
+    .section {
+      padding: 80px 40px 40px;
+    }
+    .section h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .underline {
+      width: 150px;
+      height: 4px;
+      background: linear-gradient(to right, #ff9800, #fff);
+      margin: 0 auto 40px;
+      animation: slide 2s infinite alternate;
+    }
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(10px); }
+    }
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      padding-top: 10px;
+    }
+    .skill-list li {
+      background: #1e1e1e;
+      padding: 15px 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .skill-list li:hover {
+      background-color: #333;
+      transform: scale(1.05);
+    }
+    .project-card {
+      background: #1e1e1e;
+      padding: 30px;
+      margin: 20px auto;
+      border-radius: 15px;
+      max-width: 600px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .project-card:hover {
+      background-color: #333;
+      transform: translateY(-5px);
+    }
+    .contact-box {
+      text-align: center;
+      line-height: 2;
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 15px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    .contact-box:hover {
+      background-color: #292929;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      background-color: #111;
+      margin-top: 40px;
+    }
+    .animated { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+    .animated.show { opacity: 1; transform: translateY(0); }
+    .social-links {
+      margin-top: 15px;
+    }
+    .social-links a {
+      margin: 0 10px;
+      color: #ff9800;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    .social-links a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body class="dark-theme">
+  <header>
+    <nav class="nav animated">
+      <h1 class="nav-brand">Rohit Baghel</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="btn toggle-btn" onclick="toggleTheme()">🌓</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero animated">
+    <div class="hero-text">
+      <h2>Hello, I'm <span class="highlight">Rohit Baghel</span></h2>
+      <p>Web Developer | BCA Student</p>
+      <a href="C:\Users\Lenovo\Desktop\resume" class="btn" download>Download Resume</a>
+      <div class="social-links">
+        <a href="https://github.com/techbyrohit" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/rohit-baghel-a558152b1/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="C:\Users\Lenovo\Desktop\WhatsApp Image 2025-06-13 at 7.25.16 PM.jpeg" alt="Rohit Baghel">
+    </div>
+  </section>
+
+  <section id="about" class="section animated">
+    <h2>About Me</h2>
+    <div class="underline"></div>
+    <p>I am a passionate web developer and BCA student, skilled in front-end technologies and eager to build user-friendly, responsive websites. I love combining creativity with code to bring beautiful web experiences to life.</p>
+  </section>
+
+  <section id="skills" class="section animated">
+    <h2>Skills</h2>
+    <div class="underline"></div>
+    <ul class="skill-list">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="section animated">
+    <h2>Projects</h2>
+    <div class="underline"></div>
+    <div class="project-card">
+      <h3>🌦️ Weather App</h3>
+      <p>Built with JavaScript and OpenWeather API for live updates.</p>
+    </div>
+    <div class="project-card">
+      <h3>🌐 Portfolio Website</h3>
+      <p>Fully responsive single-page website using HTML, CSS, and JS.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section animated">
+    <h2>Contact Me</h2>
+    <div class="underline"></div>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:rohitbaghel2058@gmail.com">rohitbaghel2058@gmail.com</a></p>
+      <p>📍 Location: Agra, India</p>
+    </div>
+  </section>
+
+  <footer class="animated">
+    <p>&copy; 2025 Rohit Baghel. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-theme');
+    }
+
+    const sections = document.querySelectorAll('.animated');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
